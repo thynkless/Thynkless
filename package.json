@@ -1,0 +1,1 @@
+{\n  "name": "thynkless",\n  "private": true,\n  "workspaces": [\n    "packages/*"\n  ],\n  "devDependencies": {\n    "typescript": "^4.4.4"\n  }\n}
